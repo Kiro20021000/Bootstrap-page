@@ -1,0 +1,49 @@
+header {
+    background-color: #F8F9FB;
+}
+
+.welcome-section {
+    background-color: #2B63D9;
+}
+
+.wel-text {
+    height: 156px;
+    padding-right: 90px;
+}
+.head2 {
+    line-height: 1.6;
+}
+.parr1 {
+    padding-right: 60px;
+}
+.form-btn {
+    background-color: #437EF7;
+}
+.small-par {
+    color: #B1CCFB;
+}
+.card-parr {
+    padding-right: 65px;
+}
+
+.linee {
+    width: 138px;
+    height: 5px;
+    background-color: #D9D9D9;
+}
+.imggg img {
+    height: 285px;
+    object-fit: cover;
+}
+
+.btn-light {
+    color: #437EF7;
+}
+
+.last-input {
+    background-color:#2E3545;
+    color: #A5ACBA;
+}
+.foot-par {
+    padding-right: 100px;
+}
